@@ -38,9 +38,9 @@
         '<a href="' + prefix + '#how" class="nav__link">How It Works</a>' +
         '<a href="' + prefix + '#faq" class="nav__link">FAQ</a>' +
         '<a href="/blog/" class="nav__link">Blog</a>' +
-        '<a href="https://app.fitforce.com/register?utm_source=fitforce_web&utm_medium=nav&utm_campaign=app_launch" class="btn btn--sm btn--nav" data-app-cta="nav">' +
-          '<span class="btn__short">Start free</span>' +
-          '<span class="btn__full">Start using FitForce</span>' +
+        '<a href="https://app.fitforce.com/demo?utm_source=fitforce_web&utm_medium=nav&utm_campaign=trainer_brief_demo" class="btn btn--sm btn--nav" data-app-cta="nav-demo">' +
+          '<span class="btn__short">Try demo</span>' +
+          '<span class="btn__full">Try the AI demo</span>' +
         '</a>' +
         '<a href="https://app.fitforce.com/login" class="btn btn--sm btn--nav-outline">Log in</a>' +
       '</div>' +
