@@ -1668,6 +1668,178 @@ body {
   color: var(--color-accent-light);
 }
 
+/* --- Pricing capacity rail --- */
+.pricing {
+  position: relative;
+  overflow: hidden;
+  padding: 80px 0;
+  background: #fff;
+}
+
+.pricing::before {
+  content: '';
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  right: -210px;
+  top: -230px;
+  border-radius: 50%;
+  background: var(--gradient-brand-subtle);
+  filter: blur(4px);
+  pointer-events: none;
+}
+
+.pricing__intro {
+  position: relative;
+  display: grid;
+  gap: 18px;
+  align-items: end;
+  margin-bottom: 42px;
+}
+
+.pricing__intro .section-header__title {
+  max-width: 650px;
+  margin-top: 8px;
+}
+
+.pricing__lead {
+  max-width: 520px;
+  color: var(--color-text-light);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.capacity-rail {
+  position: relative;
+  display: grid;
+  border: 1px solid var(--color-border);
+  background: var(--color-border);
+  gap: 1px;
+  box-shadow: 0 24px 70px rgba(28,25,23,0.09);
+}
+
+.capacity-step {
+  position: relative;
+  display: flex;
+  min-height: 360px;
+  flex-direction: column;
+  padding: 28px;
+  background: #fff;
+}
+
+.capacity-step--solo {
+  background: #fbfaff;
+}
+
+.capacity-step--pro {
+  color: #fff;
+  background: #211747;
+}
+
+.capacity-step__topline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.capacity-step__name {
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.capacity-step--pro .capacity-step__name {
+  color: #c4b5fd;
+}
+
+.capacity-step__price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.capacity-step__price strong {
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.capacity-step__price small {
+  color: var(--color-text-light);
+  font-size: 0.78rem;
+}
+
+.capacity-step--pro .capacity-step__price small {
+  color: #c4b5fd;
+}
+
+.capacity-step__number {
+  margin-top: 42px;
+  font-size: clamp(4.5rem, 12vw, 7.5rem);
+  font-weight: 800;
+  line-height: 0.78;
+  letter-spacing: -0.085em;
+}
+
+.capacity-step__label {
+  margin-top: 15px;
+  color: var(--color-text-light);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.capacity-step--pro .capacity-step__label,
+.capacity-step--pro .capacity-step__description {
+  color: #d6d3e8;
+}
+
+.capacity-step__description {
+  max-width: 29ch;
+  margin-top: 18px;
+  color: var(--color-text-light);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.capacity-step__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 22px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-primary);
+  font-weight: 750;
+  transition: color var(--transition), gap var(--transition);
+}
+
+.capacity-step__action:hover {
+  color: var(--color-accent);
+  gap: 24px;
+}
+
+.capacity-step--pro .capacity-step__action {
+  border-color: rgba(255,255,255,0.18);
+  color: #fff;
+}
+
+.capacity-step--pro .capacity-step__action:hover {
+  color: #fdba74;
+}
+
+.pricing__note {
+  margin-top: 18px;
+  color: var(--color-text-light);
+  font-size: 0.84rem;
+  text-align: center;
+}
+
 .final-cta {
   background: var(--gradient-dark);
 }
@@ -1691,6 +1863,14 @@ body {
   }
 
   .flow {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .pricing__intro {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+
+  .capacity-rail {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 

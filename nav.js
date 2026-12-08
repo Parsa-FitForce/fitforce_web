@@ -36,6 +36,7 @@
         '<a href="' + prefix + '#mcp" class="nav__link">AI</a>' +
         '<a href="' + prefix + '#features" class="nav__link">Features</a>' +
         '<a href="' + prefix + '#how" class="nav__link">How It Works</a>' +
+        '<a href="' + prefix + '#pricing" class="nav__link">Pricing</a>' +
         '<a href="' + prefix + '#faq" class="nav__link">FAQ</a>' +
         '<a href="/blog/" class="nav__link">Blog</a>' +
         '<a href="https://app.fitforce.com/demo?utm_source=fitforce_web&utm_medium=nav&utm_campaign=trainer_brief_demo" class="btn btn--sm btn--nav" data-app-cta="nav-demo">' +

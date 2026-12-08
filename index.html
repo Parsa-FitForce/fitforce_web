@@ -50,12 +50,12 @@
   <meta name="google-site-verification" content="ZBmbydceaQ8fhVf4Sb-ZhbGmpaiYMzr4kpq6jJ2yhKY">
 
   <!-- Preload Critical Resources -->
-  <link rel="preload" href="style.css?v=trainer-brief-demo" as="style">
+  <link rel="preload" href="style.css?v=pricing-20261207" as="style">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet"></noscript>
-  <link rel="stylesheet" href="style.css?v=trainer-brief-demo">
+  <link rel="stylesheet" href="style.css?v=pricing-20261207">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -66,12 +66,32 @@
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
     "description": "Business app for independent personal trainers with clients, sessions, invoices, waivers, workout programs, meal plans, expenses, check-ins, portal messages, built-in AI, and optional Claude or ChatGPT connections.",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock"
-    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "FitForce for up to 3 clients",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "Solo",
+        "price": "10",
+        "priceCurrency": "USD",
+        "description": "FitForce for up to 20 clients",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro",
+        "price": "25",
+        "priceCurrency": "USD",
+        "description": "FitForce for up to 100 clients",
+        "availability": "https://schema.org/InStock"
+      }
+    ],
     "publisher": {
       "@type": "Organization",
       "name": "FitForce",
@@ -407,6 +427,56 @@
           <p class="stat__label">Trainers who travel to clients' homes, parks, or offices</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="pricing__intro">
+        <div>
+          <p class="section-kicker">Simple pricing</p>
+          <h2 class="section-header__title">Pay for the client roster you manage.</h2>
+        </div>
+        <p class="pricing__lead">Every plan starts with the same FitForce workspace and AI assistant. Choose your capacity now and move up only when your roster grows.</p>
+      </div>
+
+      <div class="capacity-rail" aria-label="FitForce pricing plans">
+        <article class="capacity-step capacity-step--free" data-animate>
+          <div class="capacity-step__topline">
+            <span class="capacity-step__name">Free</span>
+            <span class="capacity-step__price"><strong>$0</strong><small>/month</small></span>
+          </div>
+          <div class="capacity-step__number">3</div>
+          <p class="capacity-step__label">clients</p>
+          <p class="capacity-step__description">A complete workspace for starting with your first few clients.</p>
+          <a href="https://app.fitforce.com/register?plan=free&amp;utm_source=fitforce_web&amp;utm_medium=pricing&amp;utm_campaign=launch_pricing" class="capacity-step__action" data-app-cta="pricing-free">Start free <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="capacity-step capacity-step--solo" data-animate>
+          <div class="capacity-step__topline">
+            <span class="capacity-step__name">Solo</span>
+            <span class="capacity-step__price"><strong>$10</strong><small>/month</small></span>
+          </div>
+          <div class="capacity-step__number">20</div>
+          <p class="capacity-step__label">clients</p>
+          <p class="capacity-step__description">Room for an established independent training business.</p>
+          <a href="https://app.fitforce.com/register?plan=solo&amp;utm_source=fitforce_web&amp;utm_medium=pricing&amp;utm_campaign=launch_pricing" class="capacity-step__action" data-app-cta="pricing-solo">Choose Solo <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="capacity-step capacity-step--pro" data-animate>
+          <div class="capacity-step__topline">
+            <span class="capacity-step__name">Pro</span>
+            <span class="capacity-step__price"><strong>$25</strong><small>/month</small></span>
+          </div>
+          <div class="capacity-step__number">100</div>
+          <p class="capacity-step__label">clients</p>
+          <p class="capacity-step__description">Capacity for a high-volume roster without enterprise pricing.</p>
+          <a href="https://app.fitforce.com/register?plan=pro&amp;utm_source=fitforce_web&amp;utm_medium=pricing&amp;utm_campaign=launch_pricing" class="capacity-step__action" data-app-cta="pricing-pro">Choose Pro <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+
+      <p class="pricing__note">No credit card at signup. Choose a plan now and change it as your roster grows.</p>
     </div>
   </section>
 
